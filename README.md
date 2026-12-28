@@ -7,7 +7,7 @@ Computer engineering student in Tehran. I build TypeScript products with coding 
 | Project | What it does | Built with |
 |---|---|---|
 | [Meeting Copilot](https://github.com/A13790618/meeting-copilot-releases) | Desktop app that transcribes English meetings live, translates them to Persian and drafts replies. 198 tests. Public installers, private source. | Electron, Next.js, PostgreSQL |
-| Healthcare apps | Five apps on FHIR and HL7 with synthetic data. 139 tests. | React, Node.js, Vitest |
+| [Healthcare apps](https://github.com/A13790618/healthcare-fhir-apps) | Five apps on FHIR and HL7 with synthetic data. 139 tests. | React, Node.js, Vitest |
 | [Northlight](https://github.com/A13790618/Northlight) | Concept site for a fictional dental clinic, with a 3D treatment viewer. [Demo](https://northlight-puce.vercel.app/en) | Next.js, React Three Fiber |
 | [Math visualizer](https://github.com/A13790618/eleni-math-visualizer) | API that draws geometry diagrams and function plots. | Python, Flask, Docker |
 
